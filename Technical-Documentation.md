@@ -1,4 +1,3 @@
-# Technical Diagrams
 ## C1 - System-level architecture
 ![grafik](https://github.com/user-attachments/assets/cce5ed58-901c-4c18-97d6-90ace781c9d6)
 
